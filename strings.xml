@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fransızca Günlük Kelime</string>
+    <string name="widget_description">1000 Fransızca kelimeyle her gün yeni kelime öğren.</string>
+    <string name="btn_prev">‹</string>
+    <string name="btn_next">›</string>
+    <string name="btn_today">Bugün</string>
+    <string name="btn_add_widget">Ana Ekrana Widget Ekle</string>
+</resources>
